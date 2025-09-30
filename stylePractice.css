@@ -1,0 +1,264 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+
+
+  /* HEADER */
+  
+}
+.header{background:  #0063A8;  }
+.header a {text-decoration: none; color: white; font-size: 10px; margin: 10px;  }
+
+
+
+
+
+
+
+ /* HEADER1 */
+
+ .header1 {
+  display: flex;
+  justify-content: space-between;
+  background-color: aliceblue;
+  align-items: center;}
+
+   .navbar{display: flex;gap: 30px;padding: 15px;}
+  
+   .header1 h1 {margin-left: 10px;}
+
+ .navbar a{
+  text-decoration: none;
+  list-style-type: none;
+  padding: 10px;
+ }
+
+
+
+
+
+    /* CONTAINER HOME */
+
+ .container_home{display: flex;justify-content: center; background-color: #fafafa;} 
+.container_home_text {
+	margin-top: 7%;
+	padding: 15px;
+	width: 50%;
+}
+.container_home_text p{ font-size: 15px; padding: 10px;}
+.container_home_text h2{color: #0063A8;}
+
+
+
+
+
+/* CONTAINER USES */
+
+.container_uses{ text-align: center;background-color: #0063A8; gap: 10px; height: 100px; padding-top: 10px;
+}
+.container_uses h2 {color : #FFFFFF;}
+.container_uses_content{
+	color: #FFFFFF;
+	font-size: 10px;
+	
+}
+.container_uses_content p{text-align: center;}
+
+
+
+
+/* CONTAINER 1 */
+   
+.typical{display: flex; justify-content: space-around;} 
+.container1{margin: 20px 0px 10px 30px; 
+}
+
+.typical_charastis table tr td {
+	padding: 15px 173px 10px 20px;
+}
+
+.typical_charastis table tr:nth-child(even) {
+  background-color: #f2f2f2; 
+}
+
+.typical_btn .button1{background-color: #FBBA00;padding: 10px 69px;font-size: 16px;font-weight: 400;}
+.typical_btn .button2 {background-color: #0063A8;padding: 10px 113px;font-size: 16px;font-weight: 400;}
+.typical_btn div{padding-bottom: 20px;}
+
+
+.container1 h3 {color: blue;font-size: 30px;padding-left: 74px;
+}
+
+.address  { box-shadow: 5px 5px 10px gray;}
+.address h4 {color: blue;padding-bottom: 10px}
+.address p{padding-right: 30px;}
+.address {text-align: center;padding: 58px 40px 10px 10px;font-size: 16px;}
+.address a{text-decoration: none;}
+.address  p{color: black; padding-bottom: 7px;}
+
+.address i {color: white;background-color: #0063A8;font-size: 22px;}
+
+
+
+
+
+
+ /* BUTTON */
+
+.btn1{display: flex; justify-content: right; }
+.btn2{display: flex; justify-content: right;}
+.button{padding: 1px 100px 0px 0px;  }
+.btn1 button{background-color: yellow; }
+.btn2 button{background-color:blue;}
+
+
+
+
+ 
+
+
+/* THEALNAR */
+
+.thealnar {display: flex; justify-content: space-between;}
+
+.the_alnahar h2 {color: blue;font-size: 40px;padding: 98px;}
+.the_alnahar h3 {margin: -105px -20px 2px 97px; font-size: 40px;}
+.the_alnahar p{font-size: 13px; padding-left:90px ;}
+.thealnar img{padding: 50px 8px 16px 8px;}
+
+
+
+
+
+
+
+  /* FORMS LABEL */
+  
+.container_section3 {
+    background: url("image5.png") no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 80px;
+}
+
+.getIn {
+  position: relative;
+  flex: 1;
+  color: #fff;
+  padding: 15px;
+}
+
+.getIn h1 {
+  font-size: 48px;
+  margin-bottom: 7px;
+}
+
+.getIn p {
+  font-size: 18px;
+}
+
+
+.form-container {
+  position: relative;
+  flex: 1;
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 10px;
+}
+.form-container p {
+	color: #fff;
+	padding: 4px 0px 0px 7px;
+}
+
+form {display: flex;flex-direction: column;gap: 30px;
+}
+.form_row{display: flex; gap: 19px; }
+.form_row p {
+	color: #fff;
+	padding: 0px 0px 9px 5px;
+}
+
+
+input, textarea {width: 100%;padding: 12px;border: 1px solid #fff;border-radius: 5px;background: transparent;color: #fff;
+  font-size: 16px;
+}
+
+
+textarea {	height: 120px;margin: 16px 0 0 0;}
+
+.submit-btn {width: 100%;background: #FFD200;font-size: 24px;font-weight: bold; padding:8px 0 8px 0 ;border: 40px;margin-top: 25px;
+  border-radius: 5px;
+}
+ form-container .placeholder{padding-bottom: 10px;}
+
+
+
+
+
+
+
+/* CONTAINER SECTION 1 */
+
+
+  .container_section1 {
+	display: flex;
+  justify-content: space-around;
+  background-color: #0063A8;
+  height: 420px;
+	
+}
+
+   
+   
+  .company_logo  ul{list-style-type: none;color: white;}
+  .company_logo h3{color: #FBBA00; padding-top: 30px; padding-left: 20px; font-size: 25px; } 
+  .company_logo .one{padding-left: 15px;}
+  .company_logo .two{padding-left: 15px;}
+  .company_logo .three{padding-left: 19px;}
+.company_logo .four{padding-left: 17px;} 
+.company_logo .four ul{padding-bottom: 30px;}
+
+
+
+
+.final_heading  {text-align: center; margin-top: 20px; }
+.final_heading p{font-size: 18px;font-weight: ; color:  black;}
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+

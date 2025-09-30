@@ -1,0 +1,112 @@
+<form>
+    <ul>
+        <li><input type="radio" name="rating" value="1" /><label>1</label></li>
+        <li><input type="radio" name="rating" value="2" /><label>2</label></li>
+        <li><input type="radio" name="rating" value="3" /><label>3</label></li>
+        <li><input type="radio" name="rating" value="4" /><label>4</label></li>
+        <span id="radio_msg"></span>
+    </ul>
+
+    <button type="button" onclick="validateRating()">submit</button>
+
+</form>
+
+
+
+
+
+
+
+
+<input type="text" name="skills" placeholder="enter your skills..." />
+<input type="text" name="skills" placeholder="enter your skills..." />
+<input type="text" name="skills" placeholder="enter your skills..." />
+<input type="text" name="skills" placeholder="enter your skills..." />
+<button onclick="validateskills()">submit</button>
+
+<br>
+<input name="hobbies" type="checkbox" value="cricket" /><label for="">cricket</label>
+<input name="hobbies" type="checkbox" value="football" /><label for="">football</label>
+<input name="hobbies" type="checkbox" value="hockey" /><label for="">hockey</label>
+<span id="hobbies_msg"></span>
+<button onclick="validateCheckbox()">submit</button>
+
+
+
+
+<script>
+
+    function validateRating() {
+        var rating_msg = document.querySelector('radio_msg')
+        var rating = document.querySelectorAll('input[name=rating]')
+        var count = 0
+        rating?.forEach(function (each) {
+            if (each.checked) {
+                count++
+            }
+        })
+        rating_msg.innerHTML = null
+
+        if (count == 0) {
+            rating_msg.innerHTML = 'please select alteast one'
+            return
+        }
+
+
+    }
+
+
+
+
+
+
+
+
+
+    function validateskills() {
+        var skills = document.querySelectorAll('input[name="skills"]')
+        var emptyskills = 0
+        skills?.forEach(function (skill) {
+            if (!skill.value) {
+                emptyskills++
+            }
+        })
+
+        if (emptyskills !== 0) {
+            alert('All fields are required')
+        }
+    }
+
+    function validateCheckbox() {
+        var checkbox_msg = document.querySelector('#hobbies_msg')
+        var checkbox = document.querySelectorAll('input[name=hobbies]')
+        var count = 0
+        checkbox?.forEach(function (each) {
+            if (each.checked) {
+                count++
+            }
+        })
+        checkbox_msg.innerHTML = null
+
+        if (count == 0) {
+            checkbox_msg.innerHTML = 'please select hobbies'
+            return
+        }
+
+        if (count == 1) {
+            checkbox_msg.innerHTML = 'please select almost two fields'
+            return
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
+</script>
